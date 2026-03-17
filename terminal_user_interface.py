@@ -6,10 +6,26 @@ Created on Fri Mar 13 12:49:03 2026
 """
 
 import os
+import getpass
+
+
 os.system("tput setaf 1")
 print("\t\t\t Hey welcome to my TUI thats make life simple")
 os.system("tput set af 7")
 print("\t\t\t_____________________________________")
+
+
+"""set password 1234"""
+
+passwd = getpass.getpass("Enter yout password : ")
+
+
+
+apass = "1234"
+if passwd != apass :
+    print("authintication is incorrect")
+    exit()
+    
 
 
 print("Where you would like to perform your job (local/remote) :" , end='')
@@ -17,7 +33,7 @@ location = input()
 print(location)
 
 
-if location == "romote":
+if location == "remote":
     remoteIP = input("Enter your IP : ")
     
 
@@ -46,7 +62,7 @@ while True:
         elif int(ch) == 3:
             os.system("yum install httpd")
         elif int(ch) == 4:
-            print("can you please enter user name: ", ent ='')
+            print("can you please enter user name: ", end ='')
             create_user = input()
             os.system("useradd {} ".format(create_user))
         elif int(ch) == 5:
